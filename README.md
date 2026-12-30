@@ -17,3 +17,8 @@ the shared trading strategy are sent to the desk, checked there on synthetic
 market paths generated for each submission, and credited when the paired
 test shows a Sharpe-ratio gain over the current head past the margin, net of
 costs. A credit is a gain on the house's simulated markets, nothing more.
+
+This round's change is a stricter toll at the strategy's final book: a
+shorter window over which a trade must earn its cost, and a smaller bonus
+for filling the book to full gross, so marginal legs are no longer bought
+at a 25 bp venue fee for their gross alone.
